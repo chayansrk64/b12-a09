@@ -3,3 +3,6 @@
   themes: dark --default, light --prefersdark, cupcake;
 }
 
+body {
+  background-color: #f5f7fa;
+}

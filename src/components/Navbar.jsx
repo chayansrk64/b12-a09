@@ -1,11 +1,13 @@
 import React from 'react';
-import { NavLink } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
+
     const links = <>
          <li><NavLink to="/">Home</NavLink></li>
          <li><NavLink to="/">My Profile</NavLink></li>
     </>
+
     return (
         <div>
              <div className="navbar bg-base-100 shadow-sm">
@@ -20,7 +22,7 @@ const Navbar = () => {
                     {links}
                 </ul>
                 </div>
-                <a className="btn btn-ghost text-xl">daisyUI</a>
+                <Link to="/" className="btn btn-ghost text-xl">GloveTalk</Link>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
@@ -28,7 +30,10 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <a className="btn">Button</a>
+                <img className='w-[40px] h-[40px] rounded-full' src="" alt="" />
+                <a className="btn">Log in</a>
+                <a className="btn">Register</a>
+                <a className="btn">Logout</a>
             </div>
             </div>
         </div>
