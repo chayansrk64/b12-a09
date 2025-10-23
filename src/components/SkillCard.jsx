@@ -16,7 +16,7 @@ import { FaStar } from "react-icons/fa6";
 // }
 
 const SkillCard = ({ skill }) => {
-  const { id, image, skillName, rating, price } = skill;
+  const { image, skillName, rating, price } = skill;
   return <div>
             <div className="card bg-base-100 shadow-sm">
             <figure>
@@ -38,7 +38,7 @@ const SkillCard = ({ skill }) => {
                     </span>
                  </div>
                 <div className="card-actions">
-                <Link to={``} className="btn btn-primary w-full">View Details</Link>
+                <Link to={``} className="btn bg-[#1d4854] w-full text-white">View Details</Link>
                 </div>
             </div>
             </div>

@@ -2,6 +2,7 @@ import React, { Suspense } from 'react';
 import Banner from '../../components/Banner';
 import Skills from '../../components/Skills';
 import TopRatedProviders from '../../components/TopRatedProviders';
+import HowItsWorks from '../../components/HowItsWorks';
 
 const skillsPromise = fetch('skills.json').then(res => res.json())
 
@@ -13,6 +14,7 @@ const Home = () => {
                 <Skills skillsPromise={skillsPromise}></Skills>
             </Suspense>
             <TopRatedProviders></TopRatedProviders>
+            <HowItsWorks></HowItsWorks>
         </div>
     );
 };
