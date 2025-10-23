@@ -18,7 +18,7 @@ import homebg4 from '../assets/home-bg-4.jpg'
 
 const Banner = () => {
     return (
-         <div className='min-h-[600px] relative'>
+         <div className='md:min-h-[600px] relative'>
       <Swiper
         spaceBetween={30}
         centeredSlides={true}
