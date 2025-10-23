@@ -1,0 +1,110 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Spanish for Beginners",
+    "providerName": "Carlos Rivera",
+    "providerEmail": "carlos@skillswap.com",
+    "price": 12,
+    "rating": 4.7,
+    "slotsAvailable": 4,
+    "description": "This beginner-friendly Spanish course is designed for learners who want to build a strong foundation in the language. Through interactive sessions, you’ll learn essential vocabulary, basic grammar structures, and everyday phrases used in real-life situations. Carlos uses a conversational approach to help you feel confident speaking from day one. Each lesson includes pronunciation practice, cultural insights, and fun exercises to reinforce learning. Whether you're preparing for travel, work, or personal growth, this course will help you start your Spanish journey with clarity and enthusiasm. No prior experience required — just a willingness to learn and engage!",
+    "image": "https://play-lh.googleusercontent.com/r3kVwyPEKq8hSjZTABnEfcPVh4pp8P2mZevSLEbuFyi2H4s6g5xb9nY_adUr4NoGYQ=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Bengali-English Language Exchange",
+    "providerName": "Labiba Rahman",
+    "providerEmail": "labiba@skillswap.com",
+    "price": 10,
+    "rating": 4.9,
+    "slotsAvailable": 6,
+    "description": "Join Labiba for a dynamic Bengali-English language exchange experience. This course is ideal for learners who want to improve conversational fluency while sharing cultural insights. Each session is structured to allow equal time for both languages, encouraging mutual learning and respectful dialogue. You’ll practice pronunciation, idioms, and real-life scenarios like greetings, storytelling, and everyday conversations. Labiba creates a warm, inclusive environment where learners feel supported and inspired. Whether you're a Bengali speaker wanting to improve your English or an English speaker curious about Bengali, this exchange fosters meaningful connections and linguistic growth. Perfect for students, travelers, and language enthusiasts!",
+    "image": "https://play-lh.googleusercontent.com/dk1cVnOsb_ZxqcEFuj7rwS1UDP40mol9oRnWfMAjW8ywv4adXVDOrVr6Ix7kTVpkWg=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "French Conversation Practice",
+    "providerName": "Julien Moreau",
+    "providerEmail": "julien@skillswap.com",
+    "price": 15,
+    "rating": 4.5,
+    "slotsAvailable": 2,
+    "description": "Enhance your spoken French with Julien’s guided conversation sessions. This course focuses on improving fluency, pronunciation, and confidence through engaging dialogues and role-play. You’ll explore topics like travel, food, hobbies, and current events while receiving gentle corrections and feedback. Julien tailors each session to your level, ensuring you’re challenged but never overwhelmed. Whether you're preparing for a trip to France or simply want to sound more natural in conversation, this course offers a relaxed yet effective learning environment. Bonus: you'll also pick up cultural nuances and expressions that textbooks often miss!",
+    "image": "https://play-lh.googleusercontent.com/zbRBl0277ATybOnrvA7itckbB9quoSO9euVLHXWvCbELoQcQ-j03kvJRq29Xz3_NT4I=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Japanese Language Exchange",
+    "providerName": "Yuki Tanaka",
+    "providerEmail": "yuki@skillswap.com",
+    "price": 11,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Practice Japanese with native speaker Yuki in a relaxed, conversational setting. This language exchange is perfect for learners who want to improve their speaking and listening skills while sharing their own language in return. Sessions include greetings, everyday phrases, cultural etiquette, and basic kanji recognition. Yuki encourages learners to ask questions and share stories, creating a friendly and respectful space for mutual growth. Whether you're a beginner or intermediate learner, you’ll gain confidence and insight into Japanese language and culture. Ideal for travelers, anime fans, or anyone curious about Japan!",
+    "image": "https://play-lh.googleusercontent.com/BQaVA47YWCjGraGLgX8ydqZMUdGIgRv8odm4nxyArKEpewbXhW4P3ZLa5TkkIRfA7xw=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 5,
+    "skillName": "German Grammar Bootcamp",
+    "providerName": "Anna Becker",
+    "providerEmail": "anna@skillswap.com",
+    "price": 18,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Struggling with German grammar? Anna’s bootcamp is here to help. This structured course breaks down complex grammar rules into digestible lessons, covering verb conjugation, sentence structure, cases, and prepositions. Each session includes examples, exercises, and real-life applications to reinforce your understanding. Anna’s teaching style is clear, patient, and supportive — ideal for learners who want to build a solid foundation or refine their skills. Whether you're preparing for exams or just want to speak more accurately, this bootcamp will boost your confidence and fluency. Prior basic knowledge of German is recommended.",
+    "image": "https://play-lh.googleusercontent.com/I5v3_Ev0sZIrp5altmDq2C_IIdAyKyNm9YJuT6SQdvOyReXVSkYMcVj32RgU2Bng0w=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Mandarin Chinese Basics",
+    "providerName": "Li Wei",
+    "providerEmail": "liwei@skillswap.com",
+    "price": 14,
+    "rating": 4.7,
+    "slotsAvailable": 4,
+    "description": "Start your Mandarin journey with Li Wei’s beginner-friendly course. You’ll learn tones, pinyin, basic characters, and essential phrases used in daily life. Each session includes pronunciation drills, vocabulary building, and cultural insights to help you understand the language in context. Li Wei uses visual aids and repetition techniques to make learning fun and effective. Whether you're planning to visit China, work with Mandarin speakers, or simply explore a new language, this course offers a strong foundation. No prior experience needed — just curiosity and commitment!",
+    "image": "https://play-lh.googleusercontent.com/DWSwQJfYa5UoSF_dY2ggW9A3yveOzaPW0jvEBjPJdOiAOZoLDh_fMuZSpY2zupKwdYY=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 7,
+    "skillName": "Italian for Travelers",
+    "providerName": "Giulia Romano",
+    "providerEmail": "giulia@skillswap.com",
+    "price": 13,
+    "rating": 4.6,
+    "slotsAvailable": 3,
+    "description": "Planning a trip to Italy? Giulia’s course will prepare you with essential Italian phrases and cultural tips for a smooth travel experience. Learn how to order food, ask for directions, book accommodations, and interact politely with locals. Each session includes role-play scenarios, pronunciation practice, and travel vocabulary. Giulia brings warmth and enthusiasm to every lesson, making it easy to absorb and apply what you learn. Whether you're visiting Rome, Venice, or a countryside village, this course ensures you’ll feel confident and connected. No prior Italian required!",
+    "image": "https://play-lh.googleusercontent.com/naInNAu3M6m5yQ0Fv_h-jKAC2pTCqkFZgrCeaSWwMmONtbxHzZu_8p9-50TgESrmSQ=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 8,
+    "skillName": "Arabic Conversation Essentials",
+    "providerName": "Omar Al-Farouq",
+    "providerEmail": "omar@skillswap.com",
+    "price": 16,
+    "rating": 4.8,
+    "slotsAvailable": 4,
+    "description": "Join Omar for a practical introduction to spoken Arabic. This course focuses on everyday conversation, greetings, numbers, and polite expressions used across Arabic-speaking countries. Omar emphasizes pronunciation and cultural context, helping you sound natural and respectful. Each session includes listening practice, dialogue exercises, and real-life scenarios. Whether you're preparing for travel, work, or personal interest, this course offers a welcoming space to begin your Arabic journey. Suitable for beginners and those with basic exposure to the language.",
+    "image": "https://play-lh.googleusercontent.com/_PTPmnOmetctNyCOHIGyClNZJ1g5c_cyfT0JPEBkkh_auKrHk6xFvGOR6LhZQd5daWJ7=w240-h480-rw",
+    "category": "Language"
+  },
+  {
+    "skillId": 9,
+    "skillName": "Russian Language Foundations",
+    "providerName": "Natalia Ivanova",
+    "providerEmail": "natalia@skillswap.com",
+    "price": 17,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Explore the Russian language with Natalia’s beginner-level course. You’ll learn the Cyrillic alphabet, basic grammar, and essential phrases for everyday communication. Each session includes pronunciation drills, vocabulary building, and cultural insights to help you understand Russian in context. Natalia’s approach is friendly and structured, making it easy to follow and retain what you learn. Whether you're interested in Russian literature, travel, or global communication, this course provides a strong foundation. No prior experience required — just a desire to learn and explore!",
+    "image": "https://play-lh.googleusercontent.com/4pasXyNuZ0eZtc716rQ-SdLQrEoVhAFDf_4WlyhT8eq9kcoZK2EYZ7ZDNovPFIDjAOA=w240-h480-rw",
+    "category": "Language"
+  }
+]

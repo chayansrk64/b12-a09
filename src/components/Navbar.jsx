@@ -30,7 +30,7 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <img className='w-[40px] h-[40px] rounded-full' src="" alt="" />
+                <img className='w-[40px] h-[40px] rounded-full' src="https://cdn-icons-png.flaticon.com/512/219/219983.png" alt="" />
                 <a className="btn">Log in</a>
                 <a className="btn">Register</a>
                 <a className="btn">Logout</a>
