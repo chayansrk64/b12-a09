@@ -11,7 +11,7 @@ const Navbar = () => {
 
     const links = <>
          <li><NavLink to="/">Home</NavLink></li>
-         <li><NavLink to="/">My Profile</NavLink></li>
+         <li><NavLink to="/my-profile">My Profile</NavLink></li>
     </>
 
     const handleLogOut = () => {
@@ -23,13 +23,7 @@ const Navbar = () => {
         .catch(error => toast(error.message))
     }
 
-     if (loading) {
-    return (
-      <div className="flex justify-center items-center h-16 bg-[#1d4854] text-white">
-        <span className="loading loading-spinner loading-md"></span>
-      </div>
-    );
-  }
+    
      
     return (
         <div className='sticky top-0 z-10'>
@@ -53,6 +47,8 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
+
+                 
               
                 {
                     user ? <>

@@ -2,6 +2,7 @@ import React, { use } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
 import { toast } from 'react-toastify';
+import GoogleLogin from '../../components/GoogleLogin';
 
 const Login = () => {
     const {logInUser} = use(AuthContext);
@@ -47,6 +48,10 @@ const Login = () => {
                 <p className='mt-3 text-center'>Don't have an Account? <Link to="/register" className='text-secondary font-semibold underline'>Register</Link> </p>
                 </fieldset>
             </form>
+            {/* google login */}
+            <div className='text-center'>
+                <GoogleLogin></GoogleLogin>
+            </div>
         </div>
         </div>
         </div>
