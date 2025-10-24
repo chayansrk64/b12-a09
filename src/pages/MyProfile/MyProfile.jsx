@@ -1,5 +1,6 @@
 import React, { use } from 'react';
 import { AuthContext } from '../../provider/AuthContext';
+import { Link } from 'react-router';
 
 const MyProfile = () => {
 
@@ -20,7 +21,7 @@ const MyProfile = () => {
                     <h2 className="card-title">{user?.displayName}</h2>
                     <p>{user?.email}</p>
                     <div className="card-actions justify-end">
-                    <button className="btn btn-primary">Update Profile</button>
+                    <Link to="/update-profile" className="btn btn-primary">Update Profile</Link>
                     </div>
                 </div>
                 </div>
