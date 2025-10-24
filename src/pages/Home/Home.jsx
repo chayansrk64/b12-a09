@@ -4,7 +4,7 @@ import Skills from '../../components/Skills';
 import TopRatedProviders from '../../components/TopRatedProviders';
 import HowItsWorks from '../../components/HowItsWorks';
 
-const skillsPromise = fetch('skills.json').then(res => res.json())
+const skillsPromise = fetch('/skills.json').then(res => res.json())
 
 const Home = () => {
     return (
