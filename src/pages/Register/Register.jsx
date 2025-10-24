@@ -2,9 +2,10 @@ import React, { use, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
 import { toast, ToastContainer } from 'react-toastify';
+import GoogleLogin from '../../components/GoogleLogin';
 
 const Register = () => {
-    const {createUser, setUser} = use(AuthContext);
+    const {createUser, setUser, updateUserProfile, setLoading} = use(AuthContext);
     const navigate = useNavigate()
     const [error, setError] = useState('')
 
@@ -12,7 +13,7 @@ const Register = () => {
     const handleRegister = (e) => {
         e.preventDefault();
         
-        const name = e.target.name.value;
+        const displayName = e.target.name.value;
         const photoURL = e.target.photoURL.value;
         const email = e.target.email.value;
         const password = e.target.password.value;
@@ -44,19 +45,38 @@ const Register = () => {
         .then(result => {
             console.log(result.user);
             const user = result.user;
-            if(user && user.displayName == null){
-                if(user.providerData){
-                    if(user.providerData[0]){
-                         if(user.providerData[0].providerId == "password"){
-                            user.displayName = name
-                            user.photoURL = photoURL
-                         }
-                    }
-                }
+            // if(user && user.displayName == null){
+            //     if(user.providerData){
+            //         if(user.providerData[0]){
+            //              if(user.providerData[0].providerId == "password"){
+            //                 user.displayName = name
+            //                 user.photoURL = photoURL
+            //              }
+            //         }
+            //     }
+            // }
+            
+
+            const profile = {
+                displayName,
+                photoURL
             }
-            setUser(user)
+
+            // update user profile
+            updateUserProfile(profile)
+            .then(() => {
+                setUser({...user, displayName, photoURL})
+                toast("User Updated Successfully!")
+            })
+            .catch(error => {
+                setUser(user)
+                toast(error.message)
+            })
+            .finally(() => setLoading(false))
+
             toast("User Created!")
             navigate('/') 
+
         })
         .catch(error => {
             console.log(error);
@@ -94,6 +114,11 @@ const Register = () => {
                 </fieldset>
 
             </form>
+            {/* google login */}
+            <div className='text-center'>
+                <GoogleLogin></GoogleLogin>
+            </div>
+
         </div>
         </div>
         <ToastContainer></ToastContainer>

@@ -1,11 +1,13 @@
 import React, { use } from 'react';
-import { Link, NavLink } from 'react-router';
+import { Link, NavLink, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthContext';
+import { toast } from 'react-toastify';
 
 const Navbar = () => {
 
-    const {user, logOutUser} = use(AuthContext)
-    console.log('user form navbar', user);
+    const {user, logOutUser, loading} = use(AuthContext)
+    const navigate = useNavigate()
+    // console.log('user form navbar', user);
 
     const links = <>
          <li><NavLink to="/">Home</NavLink></li>
@@ -14,8 +16,21 @@ const Navbar = () => {
 
     const handleLogOut = () => {
         logOutUser()
+        .then(() => {
+            toast("Logout successfull!")
+            navigate("/")
+        })
+        .catch(error => toast(error.message))
     }
 
+     if (loading) {
+    return (
+      <div className="flex justify-center items-center h-16 bg-[#1d4854] text-white">
+        <span className="loading loading-spinner loading-md"></span>
+      </div>
+    );
+  }
+     
     return (
         <div className='sticky top-0 z-10'>
              <div className="navbar bg-[#1d4854] shadow-sm text-white">
@@ -38,9 +53,11 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
+              
                 {
                     user ? <>
-                        <img className='w-10 h-10 rounded-full me-2' title={user?.displayName} src={user && user.photoURL} alt="" />
+                       
+                        <img className='w-10 h-10 rounded-full me-2' title={user?.displayName || "User"} src={ user?.photoURL} alt="" />
                         <a onClick={handleLogOut} className="btn">Logout</a>
                         </>  : 
                         <>
