@@ -1,10 +1,12 @@
-import React, { use } from 'react';
+import React, { use, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
 import { toast } from 'react-toastify';
 import GoogleLogin from '../../components/GoogleLogin';
+import { FaEye, FaEyeSlash } from 'react-icons/fa6';
 
 const Login = () => {
+    const [showPassword, setShowPassword] = useState(false);
     const {logInUser} = use(AuthContext);
     const location = useLocation()
     const navigate = useNavigate()
@@ -27,6 +29,15 @@ const Login = () => {
         })
 
     }
+
+
+
+    const togglePassword = (e) => {
+        e.preventDefault()
+        setShowPassword(!showPassword)
+    }
+
+
     return (
         <div className='flex items-center justify-center mt-10'>
          <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
@@ -39,7 +50,13 @@ const Login = () => {
                 <input type="email" name='email' className="input" placeholder="Email" />
 
                 <label className="label">Password</label>
-                <input type="password" name='password' className="input" placeholder="Password" />
+               <div className='relative'>
+                        <input type={`${showPassword ? "text" : "password"}`} name='password' className="input" placeholder="Password" />
+                        <button onClick={togglePassword} className="btn btn-xs absolute top-2 right-5">
+                        {showPassword ? <FaEyeSlash /> : <FaEye />}
+                    </button>
+                </div>
+
 
                 <div><a className="link link-hover">Forgot password?</a></div>
 

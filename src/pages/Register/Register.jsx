@@ -3,11 +3,13 @@ import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
 import { toast, ToastContainer } from 'react-toastify';
 import GoogleLogin from '../../components/GoogleLogin';
+import { FaEye, FaEyeSlash } from 'react-icons/fa6';
 
 const Register = () => {
+    const [error, setError] = useState('')
+    const [showPassword, setShowPassword] = useState(false);
     const {createUser, setUser, updateUserProfile, setLoading} = use(AuthContext);
     const navigate = useNavigate()
-    const [error, setError] = useState('')
 
 
     const handleRegister = (e) => {
@@ -85,6 +87,11 @@ const Register = () => {
 
     }
 
+    const togglePassword = (e) => {
+        e.preventDefault()
+        setShowPassword(!showPassword)
+    }
+
 
     return (
         <div className='flex items-center justify-center mt-10'>
@@ -105,7 +112,13 @@ const Register = () => {
                 <input type="email" name='email' className="input" placeholder="Email" />
                 {/* password */}
                 <label className="label">Password</label>
-                <input type="password" name='password' className="input" placeholder="Password" />
+
+                <div className='relative'>
+                <input type={`${showPassword ? "text" : "password"}`} name='password' className="input" placeholder="Password" />
+                <button onClick={togglePassword} className="btn btn-xs absolute top-2 right-5">
+                    {showPassword ? <FaEyeSlash /> : <FaEye />}
+                </button>
+                </div>
 
                 {error && <p className='text-red-500'>{error}</p>}
                 <button className="btn btn-neutral mt-4">Register</button>
