@@ -9,7 +9,7 @@ const HowItsWorks = () => {
             <div className='max-w-[1240px] mx-auto'>
 
                 <div className="flex flex-col md:flex-row justify-center gap-6">
-                    <div className="">
+                    <div className="" data-aos="fade-left">
                         <img 
                         className='shadow-2xl rounded-xl'
                         src="https://www.shutterstock.com/image-photo/young-busy-asian-business-man-600nw-2312753607.jpg" alt="" />
@@ -19,7 +19,7 @@ const HowItsWorks = () => {
                         <MdOutlineSettingsInputComponent fill='orange' size={64} className='bg-yellow-300 p-2 rounded-full' />
                     </div>
 
-                    <div className="w-full md:w-1/2 flex flex-col justify-center gap-6">
+                    <div className="w-full md:w-1/2 flex flex-col justify-center gap-6" data-aos="fade-right">
                         <div>
                             <h3 className='text-xl font-semibold pb-3'>Discover Your Perfect Course</h3>
                             <p className='text-gray-500 font-semibold border-s-2 ps-4'>Start by choosing your target language and preferred learning style — whether it’s conversational, grammar-focused, or cultural immersion. Our platform matches you with experienced tutors and curated materials that fit your goals, ensuring a personalized learning path that keeps you motivated from day one.</p>

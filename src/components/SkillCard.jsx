@@ -18,7 +18,7 @@ import { FaStar } from "react-icons/fa6";
 const SkillCard = ({ skill }) => {
   const {skillId, image, skillName, rating, price } = skill;
   return <div>
-            <div className="card bg-base-100 shadow-sm">
+            <div className="card bg-base-100 shadow-sm" data-aos="fade-up">
             <figure>
                 <img
                 className="p-4 rounded"

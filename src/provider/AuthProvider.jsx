@@ -2,7 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { AuthContext } from './AuthContext';
 import { createUserWithEmailAndPassword, GoogleAuthProvider, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from 'firebase/auth';
 import { auth } from '../firebase/firebase.config';
-
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 // google provider
 const googleProvider = new GoogleAuthProvider()
@@ -55,6 +56,15 @@ const AuthProvider = ({children}) => {
             unsubscribe()
         }
     }, [])
+
+    useEffect(() => {
+        AOS.init({
+          duration: 800, // animation duration in ms
+          easing: "ease-in-out", // easing option
+          once: true, // whether animation should happen only once
+        });
+      }, []);
+    
 
     const authData = {
         user,

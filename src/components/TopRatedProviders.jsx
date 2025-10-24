@@ -44,7 +44,7 @@ const TopRatedProviders = () => {
           },
         }}
       >
-        <SwiperSlide>
+        <SwiperSlide data-aos="fade-right">
             <img className='h-full' src="https://st5.depositphotos.com/1000975/64967/i/450/depositphotos_649678976-stock-photo-english-language-teacher-front-green.jpg" alt="" />
              <h3 className='text-xl my-3 font-semibold'>Carlos Rivera</h3>
              <div>
@@ -72,7 +72,7 @@ const TopRatedProviders = () => {
             </div>
             </div>
         </SwiperSlide>
-        <SwiperSlide>
+        <SwiperSlide data-aos="fade-left">
             <img className='h-full' src="https://st.depositphotos.com/1000975/52090/i/450/depositphotos_520909258-stock-photo-old-male-english-language-teacher.jpg" alt="" />
              <h3 className='text-xl my-3 font-semibold'>Carlos Rivera</h3>
              <div>
