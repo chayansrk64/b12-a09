@@ -1,10 +1,12 @@
-import React, { use } from 'react';
-import { Link } from 'react-router';
+import React, { use, useState } from 'react';
+import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
 import { toast, ToastContainer } from 'react-toastify';
 
 const Register = () => {
-    const {createUser} = use(AuthContext);
+    const {createUser, setUser} = use(AuthContext);
+    const navigate = useNavigate()
+    const [error, setError] = useState('')
 
 
     const handleRegister = (e) => {
@@ -15,7 +17,28 @@ const Register = () => {
         const email = e.target.email.value;
         const password = e.target.password.value;
 
-        console.log({name, photoURL, email, password});
+        // console.log({name, photoURL, email, password});
+
+        // password validation
+            const upperCase = /[A-Z]/;
+            const lowerCase = /[a-z]/;
+            const minLength = /^.{6,}$/;
+
+            if (!upperCase.test(password)) {
+                setError("Password must contain at least one uppercase letter");
+                return;
+            }
+            if (!lowerCase.test(password)) {
+                setError("Password must contain at least one lowercase letter");
+                return;
+            }
+            if (!minLength.test(password)) {
+                setError("Password must be at least 6 characters long.");
+                return;
+            }
+
+            setError("")
+
 
         createUser(email, password)
         .then(result => {
@@ -31,7 +54,9 @@ const Register = () => {
                     }
                 }
             }
+            setUser(user)
             toast("User Created!")
+            navigate('/') 
         })
         .catch(error => {
             console.log(error);
@@ -62,10 +87,12 @@ const Register = () => {
                 <label className="label">Password</label>
                 <input type="password" name='password' className="input" placeholder="Password" />
 
+                {error && <p className='text-red-500'>{error}</p>}
                 <button className="btn btn-neutral mt-4">Register</button>
-
+                
                 <p className='mt-3 text-center'>Already have an account? <Link to="/login" className='text-secondary font-semibold underline'>Login</Link> </p>
                 </fieldset>
+
             </form>
         </div>
         </div>

@@ -4,13 +4,17 @@ import { AuthContext } from '../provider/AuthContext';
 
 const Navbar = () => {
 
-    const user = use(AuthContext)
-    console.log('navbar user',user.user);
+    const {user, logOutUser} = use(AuthContext)
+    console.log('user form navbar', user);
 
     const links = <>
          <li><NavLink to="/">Home</NavLink></li>
          <li><NavLink to="/">My Profile</NavLink></li>
     </>
+
+    const handleLogOut = () => {
+        logOutUser()
+    }
 
     return (
         <div className='sticky top-0 z-10'>
@@ -34,10 +38,18 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <img className='w-10 h-10 rounded-full' src="https://cdn-icons-png.flaticon.com/512/219/219983.png" alt="" />
-                <Link to="/login" className="btn">Log in</Link>
-                <Link to="/register" className="btn">Register</Link>
-                <a className="btn">Logout</a>
+                {
+                    user ? <>
+                        <img className='w-10 h-10 rounded-full me-2' title={user?.displayName} src={user && user.photoURL} alt="" />
+                        <a onClick={handleLogOut} className="btn">Logout</a>
+                        </>  : 
+                        <>
+                    
+                        <Link to="/login" className="btn me-2">Log in</Link>
+                        <Link to="/register" className="btn">Register</Link>
+                        </>
+                }
+                
             </div>
             </div>
         </div>
