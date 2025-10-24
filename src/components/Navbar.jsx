@@ -1,7 +1,11 @@
-import React from 'react';
+import React, { use } from 'react';
 import { Link, NavLink } from 'react-router';
+import { AuthContext } from '../provider/AuthContext';
 
 const Navbar = () => {
+
+    const user = use(AuthContext)
+    console.log('navbar user',user.user);
 
     const links = <>
          <li><NavLink to="/">Home</NavLink></li>
@@ -30,9 +34,9 @@ const Navbar = () => {
                 </ul>
             </div>
             <div className="navbar-end">
-                <img className='w-[40px] h-[40px] rounded-full' src="https://cdn-icons-png.flaticon.com/512/219/219983.png" alt="" />
-                <a className="btn">Log in</a>
-                <a className="btn">Register</a>
+                <img className='w-10 h-10 rounded-full' src="https://cdn-icons-png.flaticon.com/512/219/219983.png" alt="" />
+                <Link to="/login" className="btn">Log in</Link>
+                <Link to="/register" className="btn">Register</Link>
                 <a className="btn">Logout</a>
             </div>
             </div>
