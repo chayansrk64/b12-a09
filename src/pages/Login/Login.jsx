@@ -1,15 +1,18 @@
-import React, { use, useState } from 'react';
+import React, { use, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
 import { toast } from 'react-toastify';
 import GoogleLogin from '../../components/GoogleLogin';
 import { FaEye, FaEyeSlash } from 'react-icons/fa6';
+import { sendPasswordResetEmail } from 'firebase/auth';
+import { auth } from '../../firebase/firebase.config';
 
 const Login = () => {
     const [showPassword, setShowPassword] = useState(false);
     const {logInUser} = use(AuthContext);
     const location = useLocation()
     const navigate = useNavigate()
+    const emailRef = useRef()
     // console.log(location);
 
     const handleLogIn = (e) => {
@@ -38,6 +41,37 @@ const Login = () => {
     }
 
 
+    // reset password
+    const resetPassword = () => {
+        const email = emailRef.current.value;
+        
+        sendPasswordResetEmail(auth, email)
+        .then(() => {
+            toast("Password reset email sent!")
+
+            
+      // detect email domain and redirect user to their mail service
+      const domain = email.split("@")[1].toLowerCase();
+
+      setTimeout(() => {
+        if (domain.includes("gmail")) {
+          window.open("https://mail.google.com/", "_blank");
+        } else if (domain.includes("yahoo")) {
+          window.open("https://mail.yahoo.com/", "_blank");
+        } else if (domain.includes("outlook") || domain.includes("hotmail")) {
+          window.open("https://outlook.live.com/", "_blank");
+        } else {
+          toast("Please check your email inbox for the reset link.");
+        }
+      }, 1000);
+            
+        })
+        .catch(error => {
+            console.log(error);
+        })
+         
+    }
+
     return (
         <div className='flex items-center justify-center mt-10'>
          <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
@@ -47,7 +81,7 @@ const Login = () => {
                 <fieldset className="fieldset">
                     
                 <label className="label">Email</label>
-                <input type="email" name='email' className="input" placeholder="Email" />
+                <input type="email" name='email' ref={emailRef} className="input" placeholder="Email" />
 
                 <label className="label">Password</label>
                <div className='relative'>
@@ -58,7 +92,7 @@ const Login = () => {
                 </div>
 
 
-                <div><a className="link link-hover">Forgot password?</a></div>
+                <div onClick={resetPassword}><a className="link link-hover">Forgot password?</a></div>
 
                 <button className="btn btn-neutral mt-4">Login</button>
 
