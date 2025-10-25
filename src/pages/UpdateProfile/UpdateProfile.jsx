@@ -1,7 +1,7 @@
 import React, { use, useState } from "react";
 import { AuthContext } from "../../provider/AuthContext";
-import { toast } from "react-toastify";
-
+import toast from "react-hot-toast";
+ 
 const UpdateProfile = () => {
   const { user, setUser, updateUserProfile } = use(AuthContext);
   const [name, setName] = useState(user?.displayName || "");
@@ -23,7 +23,7 @@ const UpdateProfile = () => {
         setUser({...user, displayName: name, photoURL: photoURL})
         toast("Profile Updated successfully!")
     })
-    .catch(error => toast(error.message))
+    .catch(error => toast.error(error.message))
     .finally(() => setLoading(false))
 
   }

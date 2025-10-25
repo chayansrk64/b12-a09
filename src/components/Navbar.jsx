@@ -1,11 +1,11 @@
 import React, { use } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
 import { AuthContext } from '../provider/AuthContext';
-import { toast } from 'react-toastify';
+import toast from 'react-hot-toast';
 
 const Navbar = () => {
 
-    const {user, logOutUser, loading} = use(AuthContext)
+    const {user, logOutUser} = use(AuthContext)
     const navigate = useNavigate()
     // console.log('user form navbar', user);
 
@@ -20,7 +20,7 @@ const Navbar = () => {
             toast("Logout successfull!")
             navigate("/")
         })
-        .catch(error => toast(error.message))
+        .catch(error => toast.error(error.message))
     }
 
     

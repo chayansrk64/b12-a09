@@ -1,7 +1,7 @@
 import React from 'react';
+import toast from 'react-hot-toast';
 import { useLoaderData, useParams } from 'react-router';
 
-import { ToastContainer, toast } from 'react-toastify';
 
 const SkillsDetails = () => {
     const skillsData = useLoaderData()
@@ -65,7 +65,7 @@ const SkillsDetails = () => {
             <img className='' src="https://img.freepik.com/free-vector/calendar-icon-white-background_1308-84634.jpg?semt=ais_hybrid&w=740&q=80" alt="" />
         </div>
         </div>
-        <ToastContainer></ToastContainer>
+        
         </>
     );
 };

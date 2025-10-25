@@ -1,7 +1,8 @@
 import React, { use } from 'react';
 import { AuthContext } from '../provider/AuthContext';
-import { toast } from 'react-toastify';
+
 import { useLocation, useNavigate } from 'react-router';
+import toast from 'react-hot-toast';
 
 const GoogleLogin = () => {
 
@@ -14,14 +15,14 @@ const GoogleLogin = () => {
         googleLogin()
         .then(result => {
             const user = result.user;
-            console.log("Google User",user);
+           
             setUser(user)
             toast("Google Login Successfull!")
              navigate(`${location.state ? location.state : "/"}`)
         })
         .catch(error => {
-            toast(error.message)
-            console.log(error);
+            toast.error(error.message)
+            
         })
     }
 

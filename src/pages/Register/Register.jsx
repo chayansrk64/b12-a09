@@ -1,9 +1,10 @@
 import React, { use, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
-import { toast, ToastContainer } from 'react-toastify';
+
 import GoogleLogin from '../../components/GoogleLogin';
 import { FaEye, FaEyeSlash } from 'react-icons/fa6';
+import toast from 'react-hot-toast';
 
 const Register = () => {
     const [error, setError] = useState('')
@@ -72,7 +73,7 @@ const Register = () => {
             })
             .catch(error => {
                 setUser(user)
-                toast(error.message)
+                toast.error(error.message)
             })
             .finally(() => setLoading(false))
 
@@ -81,8 +82,7 @@ const Register = () => {
 
         })
         .catch(error => {
-            console.log(error);
-            toast(error.message)
+            toast.error(error.message)
         })
 
     }
@@ -134,7 +134,6 @@ const Register = () => {
 
         </div>
         </div>
-        <ToastContainer></ToastContainer>
         </div>
     );
 };

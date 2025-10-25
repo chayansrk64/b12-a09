@@ -1,11 +1,12 @@
 import React, { use, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../../provider/AuthContext';
-import { toast } from 'react-toastify';
+
 import GoogleLogin from '../../components/GoogleLogin';
 import { FaEye, FaEyeSlash } from 'react-icons/fa6';
 import { sendPasswordResetEmail } from 'firebase/auth';
 import { auth } from '../../firebase/firebase.config';
+import toast from 'react-hot-toast';
 
 const Login = () => {
     const [showPassword, setShowPassword] = useState(false);
@@ -28,7 +29,7 @@ const Login = () => {
             navigate(`${location.state ? location.state : "/"}`)
         })
         .catch(error => {
-            toast(error.message)
+            toast.error(error.message)
         })
 
     }
@@ -67,7 +68,7 @@ const Login = () => {
             
         })
         .catch(error => {
-            console.log(error);
+            toast.error(error.message)
         })
          
     }
